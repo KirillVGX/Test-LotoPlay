@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+        />
+        <title>G&G</title>
+        <link
+            rel="stylesheet"
+            href="style.css"
+        />
+    </head>
+    <body>
+        <header class="header">
+            <div class="header__inner">
+                <h3 class="header__logo animate animate--scale">G&G</h3>
+
+                <nav class="header__navigation-wrapper">
+                    <ul class="header__navigation">
+                        <li class="header__link">
+                            <a
+                                href="#about"
+                                class="header__link-text animate animate--scale"
+                                >Про гурт</a
+                            >
+                        </li>
+                        <li class="header__link">
+                            <a
+                                href="#concerts"
+                                class="header__link-text animate animate--scale"
+                                >Концерти</a
+                            >
+                        </li>
+                        <li class="header__link">
+                            <a
+                                href="#gallery"
+                                class="header__link-text animate animate--scale"
+                                >Галерея</a
+                            >
+                        </li>
+                        <li class="header__link">
+                            <a
+                                href="#contacts"
+                                class="header__link-text animate animate--scale"
+                                >Контакти</a
+                            >
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main class="main">
+            <section class="hero">
+                <div class="hero__container">
+                    <h1 class="hero__title animate animate--left">Гурт «Грим та Грім»</h1>
+                    <h3 class="hero__subtitle animate animate--right">
+                        Справжній український рок, який гуркоче в серці.
+                    </h3>
+                    <h3 class="hero__subtitle animate animate--left">
+                        «Грим та Грім» — це поєднання
+                        <span class="selector">потужних</span> гітарних рифів,
+                        чесних текстів і вибухової енергії сцени. Ми граємо для
+                        тих, хто цінує живий звук, свободу та силу музики.
+                    </h3>
+                    <h3 class="hero__subtitle animate animate--right">
+                        <span class="selector">Наші концерти</span> — це завжди
+                        контакт з залом, драйв і емоції. Приєднуйся до нас на
+                        найближчих виступах і відчуй цей саунд наживо!
+                    </h3>
+                    <button
+                        class="hero__cta-button animate animate--left"
+                        id="heroTicketBtn"
+                    >
+                        ЗАМОВИТИ КВИТОК
+                    </button>
+                </div>
+            </section>
+
+            <section
+                class="concerts animate animate--up"
+                id="concerts"
+            >
+                <div class="concerts__container">
+                    <h2 class="concerts__title animate animate--left">Найближчі концерти</h2>
+
+                    <div class="concerts__table animate animate--right">
+                        <div class="concerts__row concerts__row--head">
+                            <div>Місто / Заклад</div>
+                            <div>К-сть місць</div>
+                            <div>Дата і час</div>
+                            <div></div>
+                        </div>
+
+                        <div class="concerts__row animate animate--left">
+                            <div>Київ — Docker-G Pub</div>
+                            <div>250</div>
+                            <div>25.10.2025, 19:00</div>
+                            <div>
+                                <button class="concerts__btn">
+                                    Замовити квиток
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="concerts__row animate animate--right">
+                            <div>Львів — !FESTrepublic</div>
+                            <div>400</div>
+                            <div>01.11.2025, 20:00</div>
+                            <div>
+                                <button class="concerts__btn">
+                                    Замовити квиток
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="concerts__row animate animate--left">
+                            <div>Одеса — Зелен театр</div>
+                            <div>700</div>
+                            <div>09.11.2025, 19:30</div>
+                            <div>
+                                <button class="concerts__btn">
+                                    Замовити квиток
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="concerts__row animate animate--right">
+                            <div>Харків — ArtZavod</div>
+                            <div>500</div>
+                            <div>16.11.2025, 19:00</div>
+                            <div>
+                                <button class="concerts__btn">
+                                    Замовити квиток
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section
+                class="band animate animate--up"
+                id="about"
+            >
+                <div class="band__container">
+                    <h2 class="band__title">Учасники гурту</h2>
+
+                    <div class="band__grid animate animate--scale">
+                        <div class="band__card">
+                            <img
+                                src="./public/1.png"
+                                alt="songer"
+                                class="band__image"
+                                loading="lazy"
+                            />
+                            <div class="band__info">
+                                <div class="band__name">Максим</div>
+                                <div class="band__role">Гітара</div>
+                            </div>
+                        </div>
+
+                        <div class="band__card animate animate--scale">
+                            <img
+                                src="./public/2.png"
+                                alt="songer"
+                                class="band__image"
+                                loading="lazy"
+                            />
+                            <div class="band__info">
+                                <div class="band__name">Олена</div>
+                                <div class="band__role">Вокал</div>
+                            </div>
+                        </div>
+
+                        <div class="band__card animate animate--scale">
+                            <img
+                                src="./public/3.png"
+                                alt="songer"
+                                class="band__image"
+                                loading="lazy"
+                            />
+                            <div class="band__info">
+                                <div class="band__name">Тарас</div>
+                                <div class="band__role">Барабани</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="about animate animate--up" id="gallery">
+                <div class="about__container">
+                    <div class="about__top">
+                        <div class="about__top-text">
+                            <h2 class="about__title animate animate--left">Наша історія</h2>
+
+                            <p class="about__text animate animate--left">
+                                «Грим та Грім» народився з бажання створювати
+                                музику, яка відчувається серцем. Ми почали свій
+                                шлях у маленькій студії в центрі Києва, де кожен
+                                акорд, кожне слово було наповнене емоціями та
+                                переживаннями. Це було місце, де народжувались
+                                наші перші пісні, де ми вчились грати разом як
+                                єдиний організм.
+                            </p>
+
+                            <p class="about__text animate animate--left">
+                                За роки нашої діяльності ми виступили на
+                                десятках сцен, від невеликих клубів до великих
+                                фестивалів. Наша музика — це поєднання
+                                традиційного року з сучасними елементами, що
+                                робить її унікальною та впізнаваною. Ми не
+                                боїмось експериментувати з звуком, додаючи
+                                електронні елементи або народні інструменти.
+                            </p>
+                        </div>
+
+                        <div class="about__image animate animate--scale">
+                            <img
+                                src="./public/about.png"
+                                alt="Концерт"
+                                loading="lazy"
+                            />
+                        </div>
+                    </div>
+
+                    <div class="about__bottom">
+                        <p class="about__text animate animate--right">
+                            Кожен наш виступ — це не просто концерт, а справжня
+                            подія, де ми ділимося своєю енергією з глядачами та
+                            створюємо неповторну атмосферу. Ми віримо, що музика
+                            має силу об’єднувати людей, створювати спільноти та
+                            надихати на зміни.
+                        </p>
+
+                        <p class="about__text animate animate--right">
+                            Наш колектив складається з досвідчених музикантів,
+                            кожен з яких привносить свій унікальний стиль та
+                            бачення. Максим створює неймовірні гітарні рифи,
+                            Олена зачаровує своїм вокалом, а Тарас тримає ритм,
+                            який змушує серця битися в унісон з музикою.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section
+                class="contact animate animate--up"
+                id="contacts"
+            >
+                <div class="contact__container">
+                    <div class="contact__header">
+                        <h2 class="contact__title">Зв'яжись з нами</h2>
+                        <p class="contact__subtitle">
+                            Хочеш замовити виступ або маєш питання? Пиши!
+                        </p>
+                    </div>
+
+                    <div class="contact__content">
+                        <form
+                            class="contact__form"
+                            id="contactForm"
+                        >
+                            <div class="contact__row">
+                                <div class="contact__field animate animate--scale">
+                                    <label class="contact__label">Ім'я</label>
+                                    <input
+                                        type="text"
+                                        name="name"
+                                        class="contact__input"
+                                    />
+                                    <small class="error"></small>
+                                </div>
+
+                                <div class="contact__field animate animate--scale">
+                                    <label class="contact__label">Email</label>
+                                    <input
+                                        type="email"
+                                        name="email"
+                                        class="contact__input"
+                                    />
+                                    <small class="error"></small>
+                                </div>
+                            </div>
+
+                            <div class="contact__field animate animate--scale">
+                                <label class="contact__label"
+                                    >Повідомлення</label
+                                >
+                                <textarea
+                                    name="message"
+                                    class="contact__textarea"
+                                    placeholder="Розкажи про свої ідеї..."
+                                ></textarea>
+                                <small class="error"></small>
+                            </div>
+
+                            <button
+                                type="submit"
+                                class="contact__btn animate animate--scale"
+                            >
+                                Відправити
+                            </button>
+                        </form>
+
+                        <div class="contact__map-card">
+                            <div class="contact__map-title">
+                                Наше місцезнаходження
+                            </div>
+
+                            <div class="contact__map">
+                                <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10177.221760360355!2d30.431212365088626!3d50.37950443201876!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4c9d8d769a9b3%3A0xf46b455419f73b23!2sDreamparts!5e0!3m2!1sru!2sua!4v1771866744745!5m2!1sru!2sua"
+                                    class="contact__iframe"
+                                    loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade"
+                                ></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer animate animate--up">
+            <div class="footer__container">
+                <div class="footer__left">
+                    <p class="footer__copyright">
+                        © 2025 «Грім та Грім». Всі права захищені.
+                    </p>
+
+                    <div class="footer__contacts">
+                        <a
+                            href="mailto:booking@lotoplay"
+                            class="footer__contact"
+                        >
+                            booking@lotoplay
+                        </a>
+                        <span class="footer__separator">·</span>
+                        <a
+                            href="tel:+380991234567"
+                            class="footer__contact"
+                        >
+                            +38 (099) 123-45-67
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer__right">
+                    <a
+                        href="#"
+                        class="footer__social"
+                        >Instagram</a
+                    >
+                    <span class="footer__separator">·</span>
+                    <a
+                        href="#"
+                        class="footer__social"
+                        >YouTube</a
+                    >
+                    <span class="footer__separator">·</span>
+                    <a
+                        href="#"
+                        class="footer__social"
+                        >Facebook</a
+                    >
+                </div>
+            </div>
+        </footer>
+
+        <div
+            class="popup"
+            id="ticketPopup"
+        >
+            <div class="popup__overlay"></div>
+
+            <div class="popup__content">
+                <button class="popup__close">&times;</button>
+
+                <h3 class="popup__title">Замовлення квитка</h3>
+
+                <p class="popup__info"></p>
+
+                <form class="popup__form">
+                    <input
+                        type="text"
+                        placeholder="Ваше ім'я"
+                        required
+                    />
+                    <input
+                        type="email"
+                        placeholder="Email"
+                        required
+                    />
+                    <button type="submit">Підтвердити</button>
+                </form>
+            </div>
+        </div>
+    </body>
+    <script src="./script.js"></script>
+</html>
